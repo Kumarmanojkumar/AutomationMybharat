@@ -1,0 +1,12 @@
+MyBharat\PageObjects\LandingPage.class
+MyBharat\PageObjects\YouthCVBuilder.class
+MyBharat\PageObjects\YouthELP.class
+MyBharat\PageObjects\EmailMobOTPVerification.class
+MyBharat\Utils\ExtentsReports.class
+MyBharat\PageObjects\YouthForgotPassword.class
+MyBharat\PageObjects\YouthRegistration.class
+MyBharat\PageObjects\YouthVo.class
+MyBharat\Utils\Logs.class
+MyBharat\AbstractComponents\AbstractComponents.class
+MyBharat\PageObjects\YouthLogin.class
+MyBharat\PageObjects\YouthProfilePage.class

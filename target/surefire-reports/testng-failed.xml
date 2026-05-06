@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="MyBharat.YouthTest.YouthTest">
+        <methods>
+          <include name="youthForGotPassword"/>
+          <include name="volunteerForBharat"/>
+          <include name="tearDown"/>
+          <include name="fillRegistrationForm"/>
+          <include name="flushReport"/>
+          <include name="youthLoginandCvBuilder"/>
+          <include name="setup"/>
+          <include name="completeProfile"/>
+          <include name="SetupExtentReport"/>
+          <include name="openLandingPage"/>
+          <include name="verifyOTP"/>
+        </methods>
+      </class> <!-- MyBharat.YouthTest.YouthTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
